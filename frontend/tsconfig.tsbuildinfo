@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/devicesview.tsx","./src/components/diagnoseview.tsx","./src/components/insightsview.tsx","./src/components/uploadmanualmodal.tsx"],"version":"5.9.3"}

@@ -1,0 +1,135 @@
+[
+  {
+    "symptom": "Washing machine not draining water",
+    "likely_causes": ["Clogged drain pump filter (coin trap)", "Kinked or blocked drain hose", "Failed drain pump motor"],
+    "steps": [
+      {"text": "Pause the cycle and check that the drain hose behind the machine is not kinked, crushed, or inserted too deeply into the standpipe.", "safety": "safe"},
+      {"text": "Place a shallow tray and towel under the lower front service flap, unplug the washer, and slowly unscrew the drain pump filter to remove coins or lint.", "safety": "careful"},
+      {"text": "If water still will not drain with a clean filter and hose, call a technician to test the drain pump.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Washing machine not spinning or clothes stay soaking wet",
+    "likely_causes": ["Unbalanced load", "No-Spin cycle selected", "Door latch or drive belt issue"],
+    "steps": [
+      {"text": "Verify the selected cycle did not disable Spin (check Spin Speed indicator on the panel).", "safety": "safe"},
+      {"text": "Open the drum after unlocking and redistribute tangled heavy items like towels or bedsheets evenly, then run Rinse+Spin.", "safety": "safe"},
+      {"text": "Ensure the machine is not overloaded or underloaded with a single heavy item.", "safety": "safe"},
+      {"text": "If the drum still fails to spin when empty, schedule a technician to inspect the motor or belt.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Washer door will not open after cycle",
+    "likely_causes": ["Water still inside drum", "Safety cool-down lock active", "Child Lock enabled", "Faulty door interlock"],
+    "steps": [
+      {"text": "Wait 3 to 5 minutes after the cycle finishes for the thermal door lock to release.", "safety": "safe"},
+      {"text": "Check whether water is visible inside the drum; if so, run a Drain+Spin cycle first.", "safety": "safe"},
+      {"text": "Check if the Child Lock icon is lit on the display and hold the Child Lock button combination for 3 seconds to unlock.", "safety": "safe"},
+      {"text": "Never pry the door open; if still locked with an empty drum, unplug and contact a technician.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Excessive shaking, banging, or walking during spin",
+    "likely_causes": ["Unlevel feet on floor", "Shipping bolts not removed (new machine)", "Unbalanced laundry load"],
+    "steps": [
+      {"text": "Pause the cycle and rearrange heavy wet items evenly around the drum.", "safety": "safe"},
+      {"text": "Rock the washer diagonally; if it wobbles, adjust the leveling feet until all four feet sit firmly on the floor.", "safety": "safe"},
+      {"text": "For a newly installed washer, confirm all rear transit/shipping bolts have been removed.", "safety": "careful"}
+    ]
+  },
+  {
+    "symptom": "Water leaking onto the floor",
+    "likely_causes": ["Loose inlet hose washer", "Excessive detergent suds overflowing", "Door gasket debris or tear", "Internal hose leak"],
+    "steps": [
+      {"text": "Inspect the door rubber gasket fold for hair, coins, or torn edges and wipe it clean.", "safety": "safe"},
+      {"text": "Check the cold/hot water inlet hose connections at the back of the machine and tap for drips.", "safety": "safe"},
+      {"text": "Use only HE (High Efficiency) detergent in the recommended amount to prevent oversudsing leaks.", "safety": "safe"},
+      {"text": "If water leaks from underneath the cabinet, turn off the water tap, unplug, and call a technician.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Error code shown on washer display",
+    "likely_causes": ["Water supply interruption", "Drain blockage", "Door not closed firmly", "Electronic sensor fault"],
+    "steps": [
+      {"text": "Note the exact error code (for example UE, OE, 4E, dE, E1, E2).", "safety": "safe"},
+      {"text": "Press the door firmly until it clicks, verify the water tap is fully open, and check the drain filter.", "safety": "safe"},
+      {"text": "Unplug the washer for 5 minutes and restart; if the error persists, upload your exact manual or call service.", "safety": "careful"}
+    ]
+  },
+  {
+    "symptom": "Washing machine not filling with water",
+    "likely_causes": ["Closed water faucet", "Clogged inlet mesh filter", "Kinked supply hose", "Faulty inlet valve"],
+    "steps": [
+      {"text": "Ensure the cold/hot water supply taps are turned fully open.", "safety": "safe"},
+      {"text": "Check the supply hose behind the washer for sharp kinks.", "safety": "safe"},
+      {"text": "Turn off the tap, unscrew the inlet hose at the washer back, and rinse sediment from the small mesh screen.", "safety": "careful"},
+      {"text": "If water reaches the valve but still will not enter, call a technician to replace the inlet solenoid valve.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Bad or moldy smell inside washing machine drum",
+    "likely_causes": ["Detergent residue and moisture trapped in door gasket", "No regular drum-clean cycle"],
+    "steps": [
+      {"text": "Leave the washer door and detergent drawer slightly ajar after each wash so the drum dries.", "safety": "safe"},
+      {"text": "Wipe inside the rubber door seal folds with a damp cloth.", "safety": "safe"},
+      {"text": "Run an empty hot Drum Clean / Tub Clean cycle with washer cleaner.", "safety": "safe"}
+    ]
+  },
+  {
+    "symptom": "Washing machine will not start or power on",
+    "likely_causes": ["Unplugged cord or tripped breaker", "Door not latched", "Delay End timer active"],
+    "steps": [
+      {"text": "Confirm the power plug is seated firmly and test the outlet with another small appliance.", "safety": "safe"},
+      {"text": "Close the washer door firmly until a click is heard and press Start/Pause.", "safety": "safe"},
+      {"text": "Check if Delay Start/Delay End is active on the display.", "safety": "safe"}
+    ]
+  },
+  {
+    "symptom": "Loud grinding or roaring noise during spin",
+    "likely_causes": ["Coin or bra wire caught between drum and tub", "Worn drum bearings"],
+    "steps": [
+      {"text": "Stop the cycle and inspect the inside of the drum and rubber seal for loose buttons, coins, or pins.", "safety": "safe"},
+      {"text": "If a loud airplane-like roaring persists even when spinning an empty drum by hand, call a technician for drum bearing inspection.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Clothes come out with detergent residue or stains",
+    "likely_causes": ["Too much detergent or cold water wash", "Overloaded drum", "Clogged dispenser drawer"],
+    "steps": [
+      {"text": "Remove and rinse the detergent dispenser drawer under warm running water.", "safety": "safe"},
+      {"text": "Reduce detergent dosage and fill the drum no more than 3/4 full so clothes can tumble freely.", "safety": "safe"}
+    ]
+  },
+  {
+    "symptom": "Fabric softener not dispensing from drawer",
+    "likely_causes": ["Blocked siphon cap in softener compartment", "Thick softener needs dilution"],
+    "steps": [
+      {"text": "Pull out the dispenser drawer, lift off the blue siphon cap, and wash away thickened buildup with warm water.", "safety": "safe"},
+      {"text": "Do not fill past the MAX line in the softener tray.", "safety": "safe"}
+    ]
+  },
+  {
+    "symptom": "Cycle takes much longer than displayed time",
+    "likely_causes": ["Low water pressure slowing fill", "Repeated spin rebalance retries", "Cold incoming water extending heating"],
+    "steps": [
+      {"text": "Open the water supply tap completely and check for household low water pressure.", "safety": "safe"},
+      {"text": "Balance bulky loads with smaller items so the washer does not stall trying to rebalance before spin.", "safety": "safe"}
+    ]
+  },
+  {
+    "symptom": "Water stays cold during hot wash cycles",
+    "likely_causes": ["Cold cycle selected accidentally", "Heating element or thermistor fault"],
+    "steps": [
+      {"text": "Confirm the temperature setting on the control panel is set to 40C or 60C rather than Cold.", "safety": "safe"},
+      {"text": "If hot cycles consistently stay cold, schedule a technician to test the heating element and temperature sensor.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Washer stops mid-cycle with suds error",
+    "likely_causes": ["Non-HE detergent or excessive detergent foam"],
+    "steps": [
+      {"text": "Wait 15 minutes for foam to settle, then run a Rinse+Spin cycle with no added detergent.", "safety": "safe"},
+      {"text": "Switch to low-suds HE detergent and measure according to water hardness and load size.", "safety": "safe"}
+    ]
+  }
+]

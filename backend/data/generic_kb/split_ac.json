@@ -1,0 +1,135 @@
+[
+  {
+    "symptom": "AC blowing warm air or not cooling",
+    "likely_causes": ["Thermostat set to Fan/Heat mode", "Clogged indoor air filter", "Low refrigerant or outdoor unit fault"],
+    "steps": [
+      {"text": "Verify the remote is set to Cool mode and the target temperature is at least 3 degrees below room temperature.", "safety": "safe"},
+      {"text": "Open the front panel, remove the washable dust filters, rinse with lukewarm water, and dry completely before reinstalling.", "safety": "careful"},
+      {"text": "Check that the outdoor condenser unit fan is spinning and unobstructed.", "safety": "safe"},
+      {"text": "If airflow is cold-free after cleaning filters, schedule an authorized technician to check refrigerant pressure.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Water leaking or dripping from indoor unit",
+    "likely_causes": ["Clogged condensate drain hose", "Dirty air filter causing coil icing and meltwater", "Improper unit tilt"],
+    "steps": [
+      {"text": "Turn off the AC from the remote and check whether the air filter is heavily clogged with dust.", "safety": "safe"},
+      {"text": "Inspect the outdoor end of the drain hose for kinks, algae blockages, or upward bends.", "safety": "careful"},
+      {"text": "If water continues leaking from the indoor chassis, turn off the breaker and call a technician to flush the internal drain pan.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Musty, sour, or bad odor from AC",
+    "likely_causes": ["Mold or mildew buildup on air filters or evaporator fins", "Stagnant water in drain tray"],
+    "steps": [
+      {"text": "Run the AC in Fan-only mode for 30 minutes to dry moisture inside the indoor unit.", "safety": "safe"},
+      {"text": "Switch off power, remove the washable air filters, and wash them with mild soap and water.", "safety": "careful"},
+      {"text": "If odor persists from deep inside the blower wheel or coil, book a professional deep-coil cleaning.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Remote control not working or unresponsive",
+    "likely_causes": ["Depleted batteries", "IR sensor blocked", "Remote lock mode active"],
+    "steps": [
+      {"text": "Replace both AAA batteries with fresh ones and verify polarity.", "safety": "safe"},
+      {"text": "Point the remote within 5 meters directly at the indoor display receiver with no obstructions.", "safety": "safe"},
+      {"text": "Test the emergency power button on the indoor unit to confirm the unit itself powers on.", "safety": "safe"}
+    ]
+  },
+  {
+    "symptom": "Indoor unit making rattling, buzzing, or loud noise",
+    "likely_causes": ["Loose front panel or air filter", "Louver vane obstruction", "Blower fan motor bearing wear"],
+    "steps": [
+      {"text": "Ensure the front intake grille clicks shut firmly on both sides.", "safety": "safe"},
+      {"text": "Check that the air filters are seated flat inside their tracks.", "safety": "safe"},
+      {"text": "If metallic grinding or loud humming continues, switch off the AC and call a technician to inspect the blower motor.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Ice or frost forming on indoor evaporator coil",
+    "likely_causes": ["Restricted airflow from dirty filter", "Low outdoor ambient temperature", "Low refrigerant charge"],
+    "steps": [
+      {"text": "Turn off Cool mode and switch to Fan mode until all visible ice melts completely.", "safety": "safe"},
+      {"text": "Clean the indoor air filters thoroughly to restore airflow.", "safety": "careful"},
+      {"text": "If icing returns quickly with clean filters, call a technician to inspect refrigerant levels and sensors.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "AC will not turn on or has no display lights",
+    "likely_causes": ["Tripped circuit breaker or unplugged cord", "Timer mode active", "Control board power fault"],
+    "steps": [
+      {"text": "Check the wall socket switch and household circuit breaker panel for a tripped breaker.", "safety": "safe"},
+      {"text": "Verify no Off-Timer is scheduled on the remote display.", "safety": "safe"},
+      {"text": "If the breaker trips repeatedly when powering on the AC, stop using it and call an electrician or technician.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "AC turns on and off frequently (short cycling)",
+    "likely_causes": ["Thermostat placed near heat source or direct draft", "Oversized cooling load set too close to room temp", "Dirty condenser or faulty thermistor"],
+    "steps": [
+      {"text": "Verify the remote is not set to Dry or Eco mode with an upper setpoint near room temperature.", "safety": "safe"},
+      {"text": "Ensure curtains or furniture are not deflecting cold air straight back into the AC intake sensor.", "safety": "safe"},
+      {"text": "If rapid cycling persists every 2-3 minutes, schedule a technician to check the temperature sensor and compressor.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Weak airflow from indoor vents",
+    "likely_causes": ["Fan speed set to Low or Quiet", "Dust-blocked air filters", "Dirty blower wheel"],
+    "steps": [
+      {"text": "Increase fan speed to High or Turbo using the remote Fan button.", "safety": "safe"},
+      {"text": "Turn off the AC and wash the indoor dust filters.", "safety": "careful"},
+      {"text": "If airflow remains weak after filter cleaning, request a technician to clean the internal blower wheel.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "White mist or fog blowing out of AC vents",
+    "likely_causes": ["High indoor humidity condensing on cold air stream", "Sudden temperature drop in humid weather"],
+    "steps": [
+      {"text": "Close windows and doors to reduce humid outdoor air entering the room.", "safety": "safe"},
+      {"text": "Switch briefly to Dry mode to lower indoor humidity, then resume Cool mode.", "safety": "safe"}
+    ]
+  },
+  {
+    "symptom": "Outdoor unit is noisy or vibrating excessively",
+    "likely_causes": ["Debris or leaves inside outdoor fan grille", "Loose mounting bracket bolts", "Compressor mount wear"],
+    "steps": [
+      {"text": "Visually inspect around the outdoor unit for leaves, plastic bags, or twigs touching the fan guard (without opening the casing).", "safety": "safe"},
+      {"text": "Do not open the outdoor unit casing; call a technician to tighten mounts or inspect the compressor.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Swing louver stuck or not oscillating",
+    "likely_causes": ["Swing option disabled on remote", "Manual adjustment jammed vane", "Stepper motor fault"],
+    "steps": [
+      {"text": "Press the Swing button on the remote to cycle auto-oscillation on.", "safety": "safe"},
+      {"text": "Power cycle the AC off and back on after 3 minutes to re-home the louver.", "safety": "safe"},
+      {"text": "Do not force the louver by hand; if still stuck, contact service to replace the louver motor.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Error code displayed on indoor unit LED",
+    "likely_causes": ["Temporary sensor glitch", "Indoor-outdoor communication interruption", "Fan or thermistor fault"],
+    "steps": [
+      {"text": "Write down the exact alphanumeric error code shown on the display.", "safety": "safe"},
+      {"text": "Turn off the AC via remote and switch off the main breaker for 5 minutes, then power back on.", "safety": "careful"},
+      {"text": "If the error code reappears after power reset, upload your exact model manual or contact an authorized technician.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "Burning or electrical smell from AC",
+    "likely_causes": ["Overheated wiring terminal or capacitor", "Dust burning on heater element if Heat mode"],
+    "steps": [
+      {"text": "Turn off the AC immediately using the remote and switch off the circuit breaker.", "safety": "careful"},
+      {"text": "Do not restart the unit; have an authorized technician inspect mains wiring and PCB components.", "safety": "technician"}
+    ]
+  },
+  {
+    "symptom": "AC trips circuit breaker immediately on startup",
+    "likely_causes": ["Short circuit in compressor or capacitor", "Damaged power cable or overloaded circuit"],
+    "steps": [
+      {"text": "Do not repeatedly reset a tripping breaker.", "safety": "safe"},
+      {"text": "Ensure no other high-wattage appliances share the same circuit.", "safety": "safe"},
+      {"text": "Call an authorized technician to test the compressor, capacitor, and mains wiring.", "safety": "technician"}
+    ]
+  }
+]

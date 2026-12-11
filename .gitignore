@@ -1,0 +1,21 @@
+# Secrets & environment
+.env
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Local FixIt runtime storage
+backend/storage/fixit.db
+backend/storage/manuals_raw/*.pdf
+backend/storage/indexes/bm25/*.pkl
+backend/storage/indexes/qdrant/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
